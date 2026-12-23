@@ -1,5 +1,7 @@
 # RoboPartPicker MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-brainbook0-robopartpicker-mcp-3530d583/badge.svg)](https://www.tensorblock.co/mcp/servers/github-brainbook0-robopartpicker-mcp-3530d583)
+
 [![brainbook0/robopartpicker-mcp MCP server](https://glama.ai/mcp/servers/brainbook0/robopartpicker-mcp/badges/score.svg)](https://glama.ai/mcp/servers/brainbook0/robopartpicker-mcp)
 
 Remote [Model Context Protocol](https://modelcontextprotocol.io) server for
